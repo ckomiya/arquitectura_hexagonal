@@ -1,0 +1,12 @@
+source 'http://rubygems.org'
+
+gem 'rack'
+gem 'rackup'
+gem 'puma'
+gem 'erubis'
+
+group :test do
+  gem 'rack-test'
+  gem 'rspec-expectations'
+  gem 'test-unit'
+end
